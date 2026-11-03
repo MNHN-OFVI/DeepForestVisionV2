@@ -82,6 +82,7 @@ def load_dino_classifier(
         str(dinov3_repo_dir),
         "dinov3_vitb16",
         source="local",
+        pretrained=False,
     ).to(device)
 
     model = DinoV3Head(backbone=backbone, num_classes=num_classes).to(device)
